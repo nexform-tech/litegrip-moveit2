@@ -176,8 +176,3 @@ intent directly.
 colcon build --packages-select litegrip_cpp litegrip_ros2_control litegrip_moveit_config
 colcon test  --packages-select litegrip_moveit_config
 ```
-
-## License
-
-Copyright © 2026 NEXFORM ROBOTICS. Licensed under the
-[Apache License 2.0](LICENSE).

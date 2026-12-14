@@ -152,7 +152,3 @@ SRDF 与 URDF 对机器人名的说法一致、规划组包含主关节而**不*
 colcon build --packages-select litegrip_cpp litegrip_ros2_control litegrip_moveit_config
 colcon test  --packages-select litegrip_moveit_config
 ```
-
-## 许可证
-
-版权所有 © 2026 NEXFORM ROBOTICS。以 [Apache License 2.0](LICENSE) 发布。
